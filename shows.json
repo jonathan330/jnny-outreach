@@ -1,66 +1,6 @@
 {
- "updated": "2026-11-28 19:39 UTC",
+ "updated": "2026-11-29 20:02 UTC",
  "shows": [
-  {
-   "artist": "A Tribute to John Lennon",
-   "event": "The 36th Annual John Lennon Tribute with The #9 Orchestra",
-   "date": "2026-11-28",
-   "time": "20:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Other",
-   "subgenre": "Other",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PEug"
-  },
-  {
-   "artist": "Bob Schneider",
-   "event": "Bob Schneider & The Moonlight Orchestra",
-   "date": "2026-11-28",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Rock",
-   "subgenre": "Alternative Rock",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAva80"
-  },
-  {
-   "artist": "Dumpstaphunk",
-   "event": "Dumpstaphunk's 5th Annual Phunksgiving w/ Uncle Roy & Spice",
-   "date": "2026-11-28",
-   "time": "21:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "R&B",
-   "subgenre": "R&B",
-   "url": "https://www.ticketmaster.com/dumpstaphunks-5th-annual-phunksgiving-w-uncle-austin-texas-11-28-2026/event/3A00650FF3151DAE"
-  },
-  {
-   "artist": "Miss May I",
-   "event": "Miss May I w/ Born of Osiris",
-   "date": "2026-11-28",
-   "time": "18:00:00",
-   "venue": "Come and Take It Live",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY43"
-  },
-  {
-   "artist": "Punchis Punchis",
-   "event": "Punchis! Punchis! Banda Rave",
-   "date": "2026-11-28",
-   "time": "21:00:00",
-   "venue": "Emo's Austin",
-   "genre": "Latin",
-   "subgenre": "Latin Electronica",
-   "url": "https://www.ticketmaster.com/punchis-punchis-banda-rave-austin-texas-11-28-2026/event/3A00653E98A19FF5"
-  },
-  {
-   "artist": "Ripe",
-   "event": "Ripe",
-   "date": "2026-11-28",
-   "time": "18:00:00",
-   "venue": "Scoot Inn",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/ripe-austin-texas-11-28-2026/event/3A006518B3D5A9E5"
-  },
   {
    "artist": "BEAT",
    "event": "Beat",
@@ -1240,6 +1180,56 @@
    "genre": "Folk",
    "subgenre": "Folk",
    "url": "https://www.ticketmaster.com/willi-carlisle-austin-texas-02-25-2027/event/3A006539E3BC92BB"
+  },
+  {
+   "artist": "Alex Cuba",
+   "event": "Alex Cuba",
+   "date": "2027-02-26",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Folk",
+   "subgenre": "Folk",
+   "url": "https://www.ticketmaster.com/alex-cuba-austin-texas-02-26-2027/event/3A006562E7D0CB3D"
+  },
+  {
+   "artist": "Chelsea Cutler",
+   "event": "IS THIS THE END? TOUR",
+   "date": "2027-02-26",
+   "time": "20:00:00",
+   "venue": "Moonline",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UG0"
+  },
+  {
+   "artist": "Nicole Moudaber",
+   "event": "Nicole Moudaber (18 and Over)",
+   "date": "2027-02-26",
+   "time": "21:00:00",
+   "venue": "The Concourse Project",
+   "genre": "Other",
+   "subgenre": "Other",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Yr6"
+  },
+  {
+   "artist": "Paramount's Laser Spectacular, featuring the Music of Pink Floyd",
+   "event": "Pink Floyd Laser Spectacular",
+   "date": "2027-02-26",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_A4"
+  },
+  {
+   "artist": "Silversun Pickups",
+   "event": "KROX Presents: Silversun Pickups: Tenterhooks Tour",
+   "date": "2027-02-26",
+   "time": "18:30:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/krox-presents-silversun-pickups-tenterhooks-tour-austin-texas-02-26-2027/event/3A00655BE50F1F40"
   }
  ]
 }
