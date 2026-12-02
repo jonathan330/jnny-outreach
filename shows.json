@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-01 01:20 UTC",
+ "updated": "2026-12-02 10:19 UTC",
  "shows": [
-  {
-   "artist": "Project Pat",
-   "event": "Project Pat",
-   "date": "2026-11-30",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Hip-Hop/Rap",
-   "subgenre": "Urban",
-   "url": "https://www.ticketmaster.com/project-pat-austin-texas-11-30-2026/event/3A00654FF306A42E"
-  },
-  {
-   "artist": "Eric Benet",
-   "event": "Eric Benet",
-   "date": "2026-12-01",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "R&B",
-   "subgenre": "R&B",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvtby"
-  },
   {
    "artist": "Victoria Monét",
    "event": "Victoria Monét - Frequency Of Love Tour",
@@ -1230,6 +1210,16 @@
    "genre": "Other",
    "subgenre": "Undefined",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeajy"
+  },
+  {
+   "artist": "Danielle Ponder",
+   "event": "Danielle Ponder",
+   "date": "2027-03-01",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "R&B",
+   "subgenre": "Soul",
+   "url": "https://www.ticketmaster.com/danielle-ponder-austin-texas-03-01-2027/event/3A00654CC3F1BF4D"
   }
  ]
 }
