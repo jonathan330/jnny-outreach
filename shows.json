@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-02 10:19 UTC",
+ "updated": "2026-12-03 14:40 UTC",
  "shows": [
-  {
-   "artist": "Victoria Monét",
-   "event": "Victoria Monét - Frequency Of Love Tour",
-   "date": "2026-12-02",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Pop",
-   "subgenre": "Pop",
-   "url": "https://www.axs.com/events/1595745/victoria-monet-tickets?skin=acllive"
-  },
   {
    "artist": "Danny Brown",
    "event": "Danny Brown - Mohawk 20th Anniversary",
@@ -100,16 +90,6 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ8GA"
-  },
-  {
-   "artist": "DJ Paul",
-   "event": "DJ Paul of Three 6 Mafia: Crunk Gods Tour w/ Montay",
-   "date": "2026-12-06",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Dance/Electronic",
-   "subgenre": "Club Dance",
-   "url": "https://www.ticketmaster.com/dj-paul-of-three-6-mafia-austin-texas-12-06-2026/event/3A0064D6E006194D"
   },
   {
    "artist": "Echos",
@@ -362,16 +342,6 @@
    "url": "https://www.axs.com/events/1473793/underoath-tickets?skin=acllive"
   },
   {
-   "artist": "the olllam",
-   "event": "the olllam",
-   "date": "2026-12-15",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/the-olllam-austin-texas-12-15-2026/event/3A006505CA0ABDB3"
-  },
-  {
    "artist": "The Five Blind Boys of Alabama",
    "event": "Blind Boys of Alabama & Asleep At The Wheel - Go Tell It On The Mountain - A Lone Star Holiday Celebration",
    "date": "2026-12-16",
@@ -510,6 +480,16 @@
    "genre": "World",
    "subgenre": "Latin",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea37"
+  },
+  {
+   "artist": "The Muppet Christmas Carol",
+   "event": "The Muppet Christmas Carol In Concert",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "venue": "Bass Concert Hall",
+   "genre": "Classical",
+   "subgenre": "Classical/Vocal",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7ax"
   },
   {
    "artist": "Toadies",
@@ -912,6 +892,16 @@
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7F4A"
   },
   {
+   "artist": "Texas Headhunters feat. Ian Moore, Jesse Dayton & Johnny Moeller",
+   "event": "Texas Headhunters feat. Ian Moore, Jesse Dayton & Johnny Moeller",
+   "date": "2027-02-10",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/texas-headhunters-feat-ian-moore-jesse-austin-texas-02-10-2027/event/3A006578E2603A11"
+  },
+  {
    "artist": "Bella Poarch",
    "event": "Bella Poarch: Picnic at the Cemetery Tour",
    "date": "2027-02-11",
@@ -1192,6 +1182,16 @@
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70Ge"
   },
   {
+   "artist": "Beach Weather",
+   "event": "Beach Weather - New Aesthetic Tour",
+   "date": "2027-02-27",
+   "time": "18:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Dance/Electronic",
+   "subgenre": "Ambient",
+   "url": "https://www.ticketmaster.com/beach-weather-new-aesthetic-tour-austin-texas-02-27-2027/event/3A006577AEE375B8"
+  },
+  {
    "artist": "Daniel Donato",
    "event": "Daniel Donato's Cosmic Country",
    "date": "2027-02-27",
@@ -1220,6 +1220,16 @@
    "genre": "R&B",
    "subgenre": "Soul",
    "url": "https://www.ticketmaster.com/danielle-ponder-austin-texas-03-01-2027/event/3A00654CC3F1BF4D"
+  },
+  {
+   "artist": "Christian Kuria",
+   "event": "Christian Kuria: EAST TOUR",
+   "date": "2027-03-02",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "R&B",
+   "subgenre": "R&B",
+   "url": "https://www.ticketmaster.com/christian-kuria-east-tour-austin-texas-03-02-2027/event/3A00653D178CF367"
   }
  ]
 }
