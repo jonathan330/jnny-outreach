@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-04 20:27 UTC",
+ "updated": "2026-12-05 19:59 UTC",
  "shows": [
-  {
-   "artist": "Cory Morrow",
-   "event": "Cory Morrow",
-   "date": "2026-12-04",
-   "time": "20:00:00",
-   "venue": "04 Center",
-   "genre": "Country",
-   "subgenre": "Country",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7kbN"
-  },
-  {
-   "artist": "Disney Worlds Collide Concert Tour",
-   "event": "Disney Descendants, ZOMBIES & Camp Rock: Worlds Collide Concert Tour",
-   "date": "2026-12-04",
-   "time": "19:00:00",
-   "venue": "Moody Center ATX",
-   "genre": "Other",
-   "subgenre": "Undefined",
-   "url": "https://www.ticketmaster.com/disney-descendants-zombies-camp-rock-worlds-austin-texas-12-04-2026/event/3A00646C3500E378"
-  },
-  {
-   "artist": "Eyes Set To Kill",
-   "event": "Eyes Set To Kill",
-   "date": "2026-12-04",
-   "time": "18:00:00",
-   "venue": "Come and Take It Live",
-   "genre": "Metal",
-   "subgenre": "Heavy Metal",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ3f-"
-  },
-  {
-   "artist": "John R. Miller",
-   "event": "John R. Miller",
-   "date": "2026-12-04",
-   "time": "20:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Country",
-   "subgenre": "Country",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZUa0"
-  },
-  {
-   "artist": "Kansas",
-   "event": "Kansas",
-   "date": "2026-12-04",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvxPS"
-  },
-  {
-   "artist": "The Black Angels",
-   "event": "Black Angels",
-   "date": "2026-12-04",
-   "time": "20:00:00",
-   "venue": "The Mohawk-Austin",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7KOZ"
-  },
   {
    "artist": "American Aquarium",
    "event": "American Aquarium",
@@ -83,9 +23,9 @@
   },
   {
    "artist": "Scarlet Demore",
-   "event": "Babe Haven, Spaced, Scarlet Demore",
+   "event": "Babe Haven, Spaced, Scarlet Demore, Echos, Summer Hoop",
    "date": "2026-12-06",
-   "time": "20:00:00",
+   "time": "18:30:00",
    "venue": "Come and Take It Live",
    "genre": "Rock",
    "subgenre": "Rock",
@@ -1210,6 +1150,36 @@
    "genre": "R&B",
    "subgenre": "R&B",
    "url": "https://www.ticketmaster.com/christian-kuria-east-tour-austin-texas-03-02-2027/event/3A00653D178CF367"
+  },
+  {
+   "artist": "Haken",
+   "event": "Haken: In A Fever Dream Tour",
+   "date": "2027-03-04",
+   "time": "19:30:00",
+   "venue": "Moonline",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mvp"
+  },
+  {
+   "artist": "Tiffany Day",
+   "event": "Tiffany Day (18 and Over)",
+   "date": "2027-03-04",
+   "time": "21:00:00",
+   "venue": "The Concourse Project",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA48x"
+  },
+  {
+   "artist": "Wheeler Walker Jr.",
+   "event": "Wheeler Walker Jr.",
+   "date": "2027-03-04",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Country",
+   "subgenre": "Country",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Poo9"
   }
  ]
 }
