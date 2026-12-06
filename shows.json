@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-05 19:59 UTC",
+ "updated": "2026-12-06 19:58 UTC",
  "shows": [
-  {
-   "artist": "American Aquarium",
-   "event": "American Aquarium",
-   "date": "2026-12-05",
-   "time": "20:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ8GA"
-  },
   {
    "artist": "Echos",
    "event": "Echos w/ Summer Hoop",
@@ -1180,6 +1170,66 @@
    "genre": "Country",
    "subgenre": "Country",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Poo9"
+  },
+  {
+   "artist": "Anna Shoemaker",
+   "event": "Anna Shoemaker",
+   "date": "2027-03-05",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAekfF"
+  },
+  {
+   "artist": "Blackberry Smoke",
+   "event": "Blackberry Smoke - All Over The Road Tour",
+   "date": "2027-03-05",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4Og"
+  },
+  {
+   "artist": "Coca-Cola Sips & Sounds Music Festival",
+   "event": "Coca Cola Sips & Sounds Summer Festival",
+   "date": "2027-03-05",
+   "time": "14:00:00",
+   "venue": "Auditorium Shores",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3ZP"
+  },
+  {
+   "artist": "New Order",
+   "event": "New Order",
+   "date": "2027-03-05",
+   "time": "19:00:00",
+   "venue": "Moody Center ATX",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/new-order-austin-texas-03-05-2027/event/3A006564CC3F9F9F"
+  },
+  {
+   "artist": "Paco Versailles",
+   "event": "Paco Versailles",
+   "date": "2027-03-05",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Dance/Electronic",
+   "subgenre": "Dance/Electronic",
+   "url": "https://www.ticketmaster.com/paco-versailles-austin-texas-03-05-2027/event/3A006538C223ECC4"
+  },
+  {
+   "artist": "Run the Jewels",
+   "event": "Run the Jewels",
+   "date": "2027-03-05",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Hip-Hop/Rap",
+   "subgenre": "Urban",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sCk"
   }
  ]
 }
