@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-06 19:58 UTC",
+ "updated": "2026-12-08 01:28 UTC",
  "shows": [
-  {
-   "artist": "Echos",
-   "event": "Echos w/ Summer Hoop",
-   "date": "2026-12-06",
-   "time": "19:30:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Pop",
-   "subgenre": "Indie Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe9a0"
-  },
-  {
-   "artist": "Scarlet Demore",
-   "event": "Babe Haven, Spaced, Scarlet Demore, Echos, Summer Hoop",
-   "date": "2026-12-06",
-   "time": "18:30:00",
-   "venue": "Come and Take It Live",
-   "genre": "Rock",
-   "subgenre": "Rock",
-   "url": "https://www.ticketweb.com/event/babe-haven-spaced-scarlet-demore-come-and-take-it-live-tickets/14192774"
-  },
-  {
-   "artist": "Soul Man Sam",
-   "event": "Blue Monday w/ Soul Man Sam & Lindsay Beaver ",
-   "date": "2026-12-07",
-   "time": "19:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Blues",
-   "subgenre": "Blues",
-   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-12-07-2026/event/3A00656CF2A2CC37"
-  },
   {
    "artist": "Insomnium",
    "event": "Insomnium w/ Amorphis",
@@ -772,6 +742,16 @@
    "url": "https://www.ticketmaster.com/gracie-abrams-the-look-at-my-austin-texas-02-06-2027/event/3A00655DA08671F8"
   },
   {
+   "artist": "Rebirth Brass Band",
+   "event": "Rebirth Brass Band",
+   "date": "2027-02-06",
+   "time": "18:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Jazz",
+   "subgenre": "Jazz",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk74"
+  },
+  {
    "artist": "Fink",
    "event": "Fink w/ Maggie Koerner",
    "date": "2027-02-07",
@@ -930,6 +910,16 @@
    "genre": "World",
    "subgenre": "World",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P0_7"
+  },
+  {
+   "artist": "Church of Cash",
+   "event": "Church of Cash",
+   "date": "2027-02-19",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Other",
+   "subgenre": "Other",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUf9"
   },
   {
    "artist": "Cody Johnson",
@@ -1230,6 +1220,46 @@
    "genre": "Hip-Hop/Rap",
    "subgenre": "Urban",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sCk"
+  },
+  {
+   "artist": "Coca-Cola Sips & Sounds Music Festival",
+   "event": "Coca Cola Sips & Sounds Summer Festival",
+   "date": "2027-03-06",
+   "time": "14:00:00",
+   "venue": "Auditorium Shores",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3ZJ"
+  },
+  {
+   "artist": "Games We Play",
+   "event": "Games We Play - \"I Wish I Never Quit\" US Tour w/ Bears in Trees",
+   "date": "2027-03-06",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Alternative",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/games-we-play-i-wish-i-austin-texas-03-06-2027/event/3A006530CC202599"
+  },
+  {
+   "artist": "Run the Jewels",
+   "event": "Run the Jewels",
+   "date": "2027-03-06",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Hip-Hop/Rap",
+   "subgenre": "Urban",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sCA"
+  },
+  {
+   "artist": "The Strike",
+   "event": "The Strike",
+   "date": "2027-03-06",
+   "time": "18:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/the-strike-austin-texas-03-06-2027/event/3A00656CCD185D9B"
   }
  ]
 }
