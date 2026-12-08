@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 01:28 UTC",
+ "updated": "2026-12-08 23:14 UTC",
  "shows": [
   {
    "artist": "Insomnium",
@@ -1260,6 +1260,36 @@
    "genre": "Pop",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/the-strike-austin-texas-03-06-2027/event/3A00656CCD185D9B"
+  },
+  {
+   "artist": "Adam Weiner",
+   "event": "Low Cut Connie: \"DOWN HERE WITH THE PEOPLE\" - 2027 Solo Tour",
+   "date": "2027-03-07",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/low-cut-connie-down-here-with-austin-texas-03-07-2027/event/3A006578E137371C"
+  },
+  {
+   "artist": "Don Omar",
+   "event": "Don Omar \"The Last King World Tour\"",
+   "date": "2027-03-07",
+   "time": "20:00:00",
+   "venue": "Moody Center ATX",
+   "genre": "Hip-Hop/Rap",
+   "subgenre": "Reggaeton",
+   "url": "https://www.ticketmaster.com/don-omar-the-last-king-world-austin-texas-03-07-2027/event/3A0064D4B74DB03F"
+  },
+  {
+   "artist": "Hum",
+   "event": "Hum w/ The Life and Times",
+   "date": "2027-03-07",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M_4"
   }
  ]
 }
