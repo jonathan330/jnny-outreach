@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-08 23:14 UTC",
+ "updated": "2026-12-10 02:34 UTC",
  "shows": [
-  {
-   "artist": "Insomnium",
-   "event": "Insomnium w/ Amorphis",
-   "date": "2026-12-08",
-   "time": "18:30:00",
-   "venue": "Come and Take It Live",
-   "genre": "Metal",
-   "subgenre": "Heavy Metal",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv60J"
-  },
-  {
-   "artist": "Beartooth",
-   "event": "Beartooth: Pure Ecstasy World Tour",
-   "date": "2026-12-09",
-   "time": "18:30:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Metal",
-   "subgenre": "Heavy Metal",
-   "url": "https://www.axs.com/events/1449718/beartooth-tickets?skin=acllive"
-  },
-  {
-   "artist": "Hayes Carll",
-   "event": "Hayes Carll w/ Calder Allen",
-   "date": "2026-12-09",
-   "time": "20:00:00",
-   "venue": "04 Center",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvg1Z"
-  },
-  {
-   "artist": "Trans-Siberian Orchestra",
-   "event": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
-   "date": "2026-12-09",
-   "time": "19:00:00",
-   "venue": "Moody Center ATX",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-austin-texas-12-09-2026/event/3A006510C43173A4"
-  },
   {
    "artist": "Hayes Carll",
    "event": "Hayes Carll w/ Calder Allen",
@@ -423,13 +383,13 @@
   },
   {
    "artist": "Bob Schneider",
-   "event": "Bob Schneider",
+   "event": "Bob Schneider w/ Nicky Diamonds",
    "date": "2026-12-30",
    "time": "20:00:00",
    "venue": "Antone's Nightclub",
    "genre": "Rock",
    "subgenre": "Alternative Rock",
-   "url": "https://www.ticketmaster.com/bob-schneider-austin-texas-12-30-2026/event/3A006530D34A3780"
+   "url": "https://www.ticketmaster.com/bob-schneider-w-nicky-diamonds-austin-texas-12-30-2026/event/3A006530D34A3780"
   },
   {
    "artist": "HeartByrne",
@@ -937,8 +897,8 @@
    "date": "2027-02-20",
    "time": "21:00:00",
    "venue": "The Concourse Project",
-   "genre": "Other",
-   "subgenre": "Other",
+   "genre": "Dance/Electronic",
+   "subgenre": "Dance/Electronic",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7MOz"
   },
   {
@@ -1290,6 +1250,46 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7M_4"
+  },
+  {
+   "artist": "Jack & Jack",
+   "event": "Jack & Jack",
+   "date": "2027-03-08",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/jack-jack-austin-texas-03-08-2027/event/3A00654FF923BCDC"
+  },
+  {
+   "artist": "Ruby Waters",
+   "event": "Ruby Waters",
+   "date": "2027-03-08",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Alternative",
+   "subgenre": "Alternative",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IPp"
+  },
+  {
+   "artist": "Sylvan Esso",
+   "event": "Sylvan Esso",
+   "date": "2027-03-08",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Dance/Electronic",
+   "subgenre": "Club Dance",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pxj7"
+  },
+  {
+   "artist": "brakence",
+   "event": "brakence: the marroW tour",
+   "date": "2027-03-09",
+   "time": "17:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/brakence-the-marrow-tour-austin-texas-03-09-2027/event/3A006554A7028EA0"
   }
  ]
 }
