@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-10 02:34 UTC",
+ "updated": "2026-12-11 05:27 UTC",
  "shows": [
-  {
-   "artist": "Hayes Carll",
-   "event": "Hayes Carll w/ Calder Allen",
-   "date": "2026-12-10",
-   "time": "20:00:00",
-   "venue": "04 Center",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvg1v"
-  },
-  {
-   "artist": "Live From Laurel Canyon",
-   "event": "Live from Laurel Canyon - Stories of American Folk Rock",
-   "date": "2026-12-10",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Rock",
-   "subgenre": "Folk Rock",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7C4"
-  },
-  {
-   "artist": "Venna",
-   "event": "Venna w/ Khal!l",
-   "date": "2026-12-10",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Hip-Hop/Rap",
-   "subgenre": "Hip-Hop/Rap",
-   "url": "https://www.ticketmaster.com/venna-w-khall-austin-texas-12-10-2026/event/3A006505C80EBA86"
-  },
   {
    "artist": "Blue October",
    "event": "Blue October",
@@ -1100,6 +1070,16 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Mvp"
+  },
+  {
+   "artist": "Rhys John Stygal ft. Nico Little & The North Americans w/ Texas Rebels",
+   "event": "Rhys John Stygal ft. Nico Little & The North Americans w/ Texas Rebels",
+   "date": "2027-03-04",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/rhys-john-stygal-ft-nico-little-austin-texas-03-04-2027/event/3A006589E13740A4"
   },
   {
    "artist": "Tiffany Day",
