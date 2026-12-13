@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-12 05:21 UTC",
+ "updated": "2026-12-13 04:00 UTC",
  "shows": [
-  {
-   "artist": "Billy Strings",
-   "event": "Billy Strings",
-   "date": "2026-12-12",
-   "time": "19:30:00",
-   "venue": "Moody Center ATX",
-   "genre": "Country",
-   "subgenre": "Bluegrass",
-   "url": "https://www.ticketmaster.com/billy-strings-austin-texas-12-12-2026/event/3A0064DE8BE85BE9"
-  },
-  {
-   "artist": "Distant Worlds: music from FINAL FANTASY",
-   "event": "Distant Worlds: Music from Final Fantasy",
-   "date": "2026-12-12",
-   "time": "20:00:00",
-   "venue": "Bass Concert Hall",
-   "genre": "Classical",
-   "subgenre": "Symphonic",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PkGF"
-  },
-  {
-   "artist": "Flight By Nothing",
-   "event": "Flight By Nothing",
-   "date": "2026-12-12",
-   "time": "20:00:00",
-   "venue": "Stubb's Indoors",
-   "genre": "Alternative",
-   "subgenre": "Alternative Rock",
-   "url": "https://www.ticketmaster.com/flight-by-nothing-austin-texas-12-12-2026/event/3A00654CF63139C5"
-  },
-  {
-   "artist": "White Denim",
-   "event": "White Denim",
-   "date": "2026-12-12",
-   "time": "20:00:00",
-   "venue": "The Mohawk-Austin",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kr_"
-  },
   {
    "artist": "A Charlie Brown Christmas",
    "event": "Charlie Brown Christmas",
@@ -50,6 +10,16 @@
    "genre": "Children's Music",
    "subgenre": "Children's Music",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZe_Z"
+  },
+  {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. w/ Kydd Jones",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-kydd-jones-austin-texas-12-13-2026/event/3A00658ADAA3ED18"
   },
   {
    "artist": "Girl Guitar Holiday Showcase",
@@ -1270,6 +1240,36 @@
    "genre": "Rock",
    "subgenre": "Indie Rock",
    "url": "https://www.ticketmaster.com/winyah-austin-texas-03-11-2027/event/3A0065779D60577C"
+  },
+  {
+   "artist": "Currents",
+   "event": "Currents",
+   "date": "2027-03-12",
+   "time": "19:00:00",
+   "venue": "Moonline",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ur7"
+  },
+  {
+   "artist": "Dancing with the Stars",
+   "event": "Dancing with the Stars: Live! - 2027 Tour",
+   "date": "2027-03-12",
+   "time": "19:30:00",
+   "venue": "Moody Center ATX",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/dancing-with-the-stars-live-2027-austin-texas-03-12-2027/event/3A006538C5B915A0"
+  },
+  {
+   "artist": "Vacations",
+   "event": "Vacations - Pursuit Of Anything Tour",
+   "date": "2027-03-12",
+   "time": "19:00:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/vacations-pursuit-of-anything-tour-austin-texas-03-12-2027/event/3A00653DFCC07F64"
   }
  ]
 }
