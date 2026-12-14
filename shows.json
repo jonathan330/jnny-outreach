@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-13 04:00 UTC",
+ "updated": "2026-12-14 03:25 UTC",
  "shows": [
-  {
-   "artist": "A Charlie Brown Christmas",
-   "event": "Charlie Brown Christmas",
-   "date": "2026-12-13",
-   "time": "16:00:00",
-   "venue": "Bass Concert Hall",
-   "genre": "Children's Music",
-   "subgenre": "Children's Music",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZe_Z"
-  },
-  {
-   "artist": "Gary Clark Jr.",
-   "event": "Gary Clark Jr. w/ Kydd Jones",
-   "date": "2026-12-13",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Rock",
-   "url": "https://www.ticketmaster.com/gary-clark-jr-w-kydd-jones-austin-texas-12-13-2026/event/3A00658ADAA3ED18"
-  },
-  {
-   "artist": "Girl Guitar Holiday Showcase",
-   "event": "Girl Guitar Holiday Showcase",
-   "date": "2026-12-13",
-   "time": "16:00:00",
-   "venue": "Stubb's Indoors",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/girl-guitar-holiday-showcase-austin-texas-12-13-2026/event/3A006570B8C46C71"
-  },
-  {
-   "artist": "Grieves",
-   "event": "Grieves w/ Mouse Powell",
-   "date": "2026-12-13",
-   "time": "20:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Hip-Hop/Rap",
-   "subgenre": "Urban",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeaok"
-  },
-  {
-   "artist": "Molly Tuttle",
-   "event": "Molly Tuttle x Marty Stuart: Guitars on Fire",
-   "date": "2026-12-13",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Country",
-   "subgenre": "Bluegrass",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvO4Y"
-  },
-  {
-   "artist": "The Rock and Roll Playhouse",
-   "event": "Rock and Roll Playhouse",
-   "date": "2026-12-13",
-   "time": "12:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Rock",
-   "subgenre": "Rock & Roll",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvFjs"
-  },
   {
    "artist": "Pentatonix",
    "event": "Pentatonix: Christmas in the City Tour ",
@@ -1270,6 +1210,56 @@
    "genre": "Pop",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/vacations-pursuit-of-anything-tour-austin-texas-03-12-2027/event/3A00653DFCC07F64"
+  },
+  {
+   "artist": "David Kushner",
+   "event": "David Kushner",
+   "date": "2027-03-13",
+   "time": "20:00:00",
+   "venue": "Moonline",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzAa"
+  },
+  {
+   "artist": "Pat Barrett",
+   "event": "I’ve Got A Fire Tour with Pat Barrett - Austin, TX",
+   "date": "2027-03-13",
+   "time": "19:00:00",
+   "venue": "LifeFamily Austin",
+   "genre": "Religious",
+   "subgenre": "Contemporary Christian",
+   "url": "https://www.ticketweb.com/event/ive-got-a-fire-tour-lifefamily-austin-tickets/14927213"
+  },
+  {
+   "artist": "Pepper",
+   "event": "Pepper w/ Tunnel Vision",
+   "date": "2027-03-13",
+   "time": "20:00:00",
+   "venue": "Central Machine Works",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zA_"
+  },
+  {
+   "artist": "Ricardo Arjona",
+   "event": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+   "date": "2027-03-13",
+   "time": "20:00:00",
+   "venue": "Moody Center ATX",
+   "genre": "World",
+   "subgenre": "Latin",
+   "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF"
+  },
+  {
+   "artist": "deadmau5",
+   "event": "Deadmau5",
+   "date": "2027-03-13",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Dance/Electronic",
+   "subgenre": "Club Dance",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7E_V"
   }
  ]
 }
