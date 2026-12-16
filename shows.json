@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-15 09:39 UTC",
+ "updated": "2026-12-16 05:39 UTC",
  "shows": [
-  {
-   "artist": "Pentatonix",
-   "event": "Pentatonix: Christmas in the City Tour ",
-   "date": "2026-12-15",
-   "time": "19:00:00",
-   "venue": "Moody Center ATX",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/pentatonix-christmas-in-the-city-tour-austin-texas-12-15-2026/event/3A006504EE731AE5"
-  },
-  {
-   "artist": "UNDERØATH",
-   "event": "Underoath - Define the Great Line 20th Anniversary Tour",
-   "date": "2026-12-15",
-   "time": "18:30:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.axs.com/events/1473793/underoath-tickets?skin=acllive"
-  },
   {
    "artist": "The Five Blind Boys of Alabama",
    "event": "Blind Boys of Alabama & Asleep At The Wheel - Go Tell It On The Mountain - A Lone Star Holiday Celebration",
@@ -60,6 +40,16 @@
    "genre": "Country",
    "subgenre": "Country",
    "url": "https://www.ticketmaster.com/tanner-usrey-w-cam-allen-austin-texas-12-17-2026/event/3A00650FEB5EF883"
+  },
+  {
+   "artist": "DJ Mel",
+   "event": "DJ Mel",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Dance/Electronic",
+   "subgenre": "Club Dance",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAood"
   },
   {
    "artist": "La La Brooks",
