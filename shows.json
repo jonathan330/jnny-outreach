@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 05:39 UTC",
+ "updated": "2026-12-16 20:51 UTC",
  "shows": [
   {
    "artist": "The Five Blind Boys of Alabama",
@@ -102,6 +102,16 @@
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZMa0"
   },
   {
+   "artist": "Lucy Bedroque",
+   "event": "Lucy Bedroque w/ pinponpanpon",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "venue": "The Mohawk-Austin",
+   "genre": "Hip-Hop/Rap",
+   "subgenre": "Hip-Hop/Rap",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZg3p"
+  },
+  {
    "artist": "SKYROCKET!",
    "event": "SKYROCKET!",
    "date": "2026-12-19",
@@ -160,6 +170,16 @@
    "genre": "Classical",
    "subgenre": "Classical/Vocal",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7ax"
+  },
+  {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. w/ Alan Haynes",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-alan-haynes-austin-texas-12-23-2026/event/3A00658FDB63C425"
   },
   {
    "artist": "Toadies",
@@ -322,6 +342,16 @@
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PkGa"
   },
   {
+   "artist": "Austin Symphony Orchestra",
+   "event": "Austin Symphony Orchestra",
+   "date": "2027-01-17",
+   "time": "14:00:00",
+   "venue": "Michael & Susan Dell Hall",
+   "genre": "Other",
+   "subgenre": "Other",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa0v"
+  },
+  {
    "artist": "Dan Penn & Spooner Oldham w/ Theo Lawrence & Barfield the Tyrant",
    "event": "Dan Penn & Spooner Oldham w/ Theo Lawrence & Barfield the Tyrant",
    "date": "2027-01-20",
@@ -350,6 +380,16 @@
    "genre": "Pop",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7E8v"
+  },
+  {
+   "artist": "Gigi Perez",
+   "event": "Gigi Perez",
+   "date": "2027-01-22",
+   "time": "18:30:00",
+   "venue": "Michael & Susan Dell Hall",
+   "genre": "Alternative",
+   "subgenre": "Indie Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz8y"
   },
   {
    "artist": "Slim Thug",
@@ -390,6 +430,16 @@
    "genre": "Blues",
    "subgenre": "Soul-Blues",
    "url": "https://www.ticketmaster.com/eddie-9v-austin-texas-01-28-2027/event/3A006543E17F76D8"
+  },
+  {
+   "artist": "Sawyer Hill",
+   "event": "Sawyer Hill",
+   "date": "2027-01-28",
+   "time": "17:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/sawyer-hill-austin-texas-01-28-2027/event/3A0064C1D67EC8CC"
   },
   {
    "artist": "Liam St. John",
@@ -520,6 +570,16 @@
    "genre": "Dance/Electronic",
    "subgenre": "Club Dance",
    "url": "https://www.ticketmaster.com/boombox-austin-texas-02-06-2027/event/3A006548C4F6452D"
+  },
+  {
+   "artist": "Fellow Travelers",
+   "event": "Fellow Travelers",
+   "date": "2027-02-06",
+   "time": "19:30:00",
+   "venue": "Michael & Susan Dell Hall",
+   "genre": "Other",
+   "subgenre": "Other",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZs17"
   },
   {
    "artist": "Gracie Abrams",
