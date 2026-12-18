@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-17 17:44 UTC",
+ "updated": "2026-12-18 17:28 UTC",
  "shows": [
-  {
-   "artist": "Carolyn Wonderland",
-   "event": "Carolyn Wonderland",
-   "date": "2026-12-17",
-   "time": "20:00:00",
-   "venue": "04 Center",
-   "genre": "Blues",
-   "subgenre": "Blues",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7kb0"
-  },
-  {
-   "artist": "Robert Earl Keen",
-   "event": "Robert Earl Keen w/ Drayton Farley",
-   "date": "2026-12-17",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Country",
-   "subgenre": "Country",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IP3"
-  },
-  {
-   "artist": "Tanner Usrey",
-   "event": "Tanner Usrey w/ Cam Allen",
-   "date": "2026-12-17",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Country",
-   "subgenre": "Country",
-   "url": "https://www.ticketmaster.com/tanner-usrey-w-cam-allen-austin-texas-12-17-2026/event/3A00650FEB5EF883"
-  },
   {
    "artist": "DJ Mel",
    "event": "DJ Mel",
@@ -292,6 +262,16 @@
    "url": "https://www.ticketmaster.com/rob-baird-birthday-bash-austin-texas-01-08-2027/event/3A0064FBE21DF89B"
   },
   {
+   "artist": "differentchris",
+   "event": "differentchris",
+   "date": "2027-01-08",
+   "time": "19:00:00",
+   "venue": "Come and Take It Live",
+   "genre": "Alternative",
+   "subgenre": "Indie Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZMAo"
+  },
+  {
    "artist": "Jackie Venson",
    "event": "Jackie Venson's 5th Annual January Residency w/ Big Bill ",
    "date": "2027-01-09",
@@ -310,6 +290,16 @@
    "genre": "Country",
    "subgenre": "Country",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA787y"
+  },
+  {
+   "artist": "Molecular Steve",
+   "event": "Molecular Steve",
+   "date": "2027-01-15",
+   "time": "19:30:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Rock",
+   "subgenre": "Indie Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAfa"
   },
   {
    "artist": "Jackie Venson",
@@ -340,6 +330,16 @@
    "genre": "Other",
    "subgenre": "Other",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa0v"
+  },
+  {
+   "artist": "Jake Andrews w/ Paul Val & More Special Guests",
+   "event": "Jake Andrews w/ Paul Val & More Special Guests",
+   "date": "2027-01-19",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/jake-andrews-w-paul-val-more-austin-texas-01-19-2027/event/3A006591D7A1907D"
   },
   {
    "artist": "Dan Penn & Spooner Oldham w/ Theo Lawrence & Barfield the Tyrant",
@@ -1320,6 +1320,16 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKr4"
+  },
+  {
+   "artist": "Cursive",
+   "event": "Cursive (21 and Over)",
+   "date": "2027-03-17",
+   "time": "19:00:00",
+   "venue": "Swan Dive",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAbJ4"
   }
  ]
 }
