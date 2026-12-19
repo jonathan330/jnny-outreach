@@ -1,56 +1,6 @@
 {
- "updated": "2026-12-18 17:28 UTC",
+ "updated": "2026-12-19 16:38 UTC",
  "shows": [
-  {
-   "artist": "DJ Mel",
-   "event": "DJ Mel",
-   "date": "2026-12-18",
-   "time": "19:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Dance/Electronic",
-   "subgenre": "Club Dance",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAood"
-  },
-  {
-   "artist": "La La Brooks",
-   "event": "Antone's R&B Christmas: LaLa Brooks (The Crystals), Willie Buck & More",
-   "date": "2026-12-18",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "R&B",
-   "subgenre": "R&B",
-   "url": "https://www.ticketmaster.com/antones-rb-christmas-lala-brooks-the-austin-texas-12-18-2026/event/3A00655101205CA8"
-  },
-  {
-   "artist": "The Sword",
-   "event": "The Sword - Mohawk 20th Anniversary",
-   "date": "2026-12-18",
-   "time": "20:00:00",
-   "venue": "The Mohawk-Austin",
-   "genre": "Metal",
-   "subgenre": "Metal",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Kr4"
-  },
-  {
-   "artist": "William Beckmann",
-   "event": "William Beckmann - Las Posadas Tour",
-   "date": "2026-12-18",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Country",
-   "subgenre": "Country",
-   "url": "https://www.axs.com/events/1645202/william-beckmann-tickets?skin=acllive&_gl=1*18ycnxl*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0"
-  },
-  {
-   "artist": "Yaelokre",
-   "event": "Yaelokre w/ Ben Caplan",
-   "date": "2026-12-18",
-   "time": "20:00:00",
-   "venue": "Brushy Street Commons",
-   "genre": "Folk",
-   "subgenre": "Alternative Folk",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JoQ6"
-  },
   {
    "artist": "INZO",
    "event": "INZO at The Concourse Project - Ages 18+",
@@ -413,13 +363,13 @@
   },
   {
    "artist": "Eddie 9V",
-   "event": "Eddie 9V",
+   "event": "Eddie 9V w/ Ben Chapman",
    "date": "2027-01-28",
    "time": "20:00:00",
    "venue": "Antone's Nightclub",
    "genre": "Blues",
    "subgenre": "Soul-Blues",
-   "url": "https://www.ticketmaster.com/eddie-9v-austin-texas-01-28-2027/event/3A006543E17F76D8"
+   "url": "https://www.ticketmaster.com/eddie-9v-w-ben-chapman-austin-texas-01-28-2027/event/3A006543E17F76D8"
   },
   {
    "artist": "Sawyer Hill",
@@ -480,6 +430,16 @@
    "genre": "Blues",
    "subgenre": "Blues",
    "url": "https://www.ticketmaster.com/jackie-vensons-5th-annual-january-residency-austin-texas-01-30-2027/event/3A006550D6734A3F"
+  },
+  {
+   "artist": "Tyler Halverson",
+   "event": "Tyler Halverson",
+   "date": "2027-01-30",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Country",
+   "subgenre": "Country",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAYeK"
   },
   {
    "artist": "Sons of Cream",
@@ -642,6 +602,16 @@
    "url": "https://www.ticketmaster.com/texas-headhunters-feat-ian-moore-jesse-austin-texas-02-10-2027/event/3A006578E2603A11"
   },
   {
+   "artist": "Amira Elfeky",
+   "event": "Amira Elfeky",
+   "date": "2027-02-11",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Rock",
+   "subgenre": "Heartland Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANqP"
+  },
+  {
    "artist": "Bella Poarch",
    "event": "Bella Poarch: Picnic at the Cemetery Tour",
    "date": "2027-02-11",
@@ -710,6 +680,16 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/los-lonely-boys-austin-texas-02-13-2027/event/3A006548C1A93BFA"
+  },
+  {
+   "artist": "THE LEGEND OF KORRA IN CONCERT",
+   "event": "THE LEGEND OF KORRA IN CONCERT",
+   "date": "2027-02-13",
+   "time": "19:30:00",
+   "venue": "Bass Concert Hall",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7aN"
   },
   {
    "artist": "Hot 8 Brass Band",
@@ -992,6 +972,16 @@
    "url": "https://www.ticketmaster.com/christian-kuria-east-tour-austin-texas-03-02-2027/event/3A00653D178CF367"
   },
   {
+   "artist": "76th Street",
+   "event": "76th Street",
+   "date": "2027-03-04",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Pop",
+   "subgenre": "Indie Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANq3"
+  },
+  {
    "artist": "Haken",
    "event": "Haken: In A Fever Dream Tour",
    "date": "2027-03-04",
@@ -1120,6 +1110,16 @@
    "genre": "Rock",
    "subgenre": "Alternative Rock",
    "url": "https://www.axs.com/events/1727312/houndmouth-tickets?skin=acllive&_gl=1*gmbae1*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3O"
+  },
+  {
+   "artist": "Radio Free Alice",
+   "event": "Radio Free Alice",
+   "date": "2027-03-06",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKJ7"
   },
   {
    "artist": "Run the Jewels",
@@ -1330,6 +1330,16 @@
    "genre": "Rock",
    "subgenre": "Alternative Rock",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAbJ4"
+  },
+  {
+   "artist": "ZZ Top",
+   "event": "ZZ Top",
+   "date": "2027-03-18",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAg"
   }
  ]
 }
