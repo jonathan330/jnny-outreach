@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-19 16:38 UTC",
+ "updated": "2026-12-20 16:57 UTC",
  "shows": [
-  {
-   "artist": "INZO",
-   "event": "INZO at The Concourse Project - Ages 18+",
-   "date": "2026-12-19",
-   "time": "21:00:00",
-   "venue": "The Concourse Project",
-   "genre": "Dance/Electronic",
-   "subgenre": "Dance/Electronic",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZMa0"
-  },
-  {
-   "artist": "Lucy Bedroque",
-   "event": "Lucy Bedroque w/ pinponpanpon",
-   "date": "2026-12-19",
-   "time": "19:00:00",
-   "venue": "The Mohawk-Austin",
-   "genre": "Hip-Hop/Rap",
-   "subgenre": "Hip-Hop/Rap",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZg3p"
-  },
-  {
-   "artist": "SKYROCKET!",
-   "event": "SKYROCKET!",
-   "date": "2026-12-19",
-   "time": "20:00:00",
-   "venue": "3TEN ACL Live",
-   "genre": "Other",
-   "subgenre": "Other",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe44y"
-  },
-  {
-   "artist": "Soulhat",
-   "event": "Soulhat w/ English Teeth",
-   "date": "2026-12-19",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Alternative Rock",
-   "url": "https://www.ticketmaster.com/soulhat-w-english-teeth-austin-texas-12-19-2026/event/3A006564E241BE4D"
-  },
   {
    "artist": "In The Christmas Mood",
    "event": "In The Christmas Mood w/ Glenn Miller Orchestra",
@@ -1340,6 +1300,26 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAg"
+  },
+  {
+   "artist": "Billboard Presents: THE STAGE at SXSW",
+   "event": "Billboard Presents: THE STAGE at SXSW -  SUBTRONICS",
+   "date": "2027-03-19",
+   "time": "19:00:00",
+   "venue": "Moody Amphitheater",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/billboard-presents-the-stage-at-sxsw-austin-texas-03-19-2027/event/3A006581DEC684E1"
+  },
+  {
+   "artist": "La Mafia",
+   "event": "LA Mafia",
+   "date": "2027-03-19",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "World",
+   "subgenre": "Latin",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IAJ"
   }
  ]
 }
