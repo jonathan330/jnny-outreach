@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-20 16:57 UTC",
+ "updated": "2026-12-21 20:52 UTC",
  "shows": [
-  {
-   "artist": "In The Christmas Mood",
-   "event": "In The Christmas Mood w/ Glenn Miller Orchestra",
-   "date": "2026-12-20",
-   "time": "15:00:00",
-   "venue": "Bass Concert Hall",
-   "genre": "Other",
-   "subgenre": "",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_P4"
-  },
   {
    "artist": "Soul Man Sam",
    "event": "Blue Monday w/ Soul Man Sam & Brad Stivers",
@@ -1320,6 +1310,16 @@
    "genre": "World",
    "subgenre": "Latin",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7IAJ"
+  },
+  {
+   "artist": "Billboard Presents: THE STAGE at SXSW",
+   "event": "Billboard Presents: THE STAGE at SXSW - TITO DOUBLE P",
+   "date": "2027-03-20",
+   "time": "19:00:00",
+   "venue": "Moody Amphitheater",
+   "genre": "Other",
+   "subgenre": "Undefined",
+   "url": "https://www.ticketmaster.com/billboard-presents-the-stage-at-sxsw-austin-texas-03-20-2027/event/3A006581DF138551"
   }
  ]
 }
