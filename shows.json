@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-22 18:52 UTC",
+ "updated": "2026-12-23 18:46 UTC",
  "shows": [
-  {
-   "artist": "Mariachi Sol De Mexico",
-   "event": "Mariachi Sol De Mexico",
-   "date": "2026-12-22",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "World",
-   "subgenre": "Latin",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea37"
-  },
-  {
-   "artist": "The Muppet Christmas Carol",
-   "event": "The Muppet Christmas Carol In Concert",
-   "date": "2026-12-22",
-   "time": "19:00:00",
-   "venue": "Bass Concert Hall",
-   "genre": "Classical",
-   "subgenre": "Classical/Vocal",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7ax"
-  },
   {
    "artist": "Gary Clark Jr.",
    "event": "Gary Clark Jr. w/ Alan Haynes",
@@ -1310,6 +1290,26 @@
    "genre": "Other",
    "subgenre": "Undefined",
    "url": "https://www.ticketmaster.com/billboard-presents-the-stage-at-sxsw-austin-texas-03-20-2027/event/3A006581DF138551"
+  },
+  {
+   "artist": "Frank Turner & the Sleeping Souls",
+   "event": "Frank Turner & The Sleeping Souls: Last Evenings World Tour",
+   "date": "2027-03-22",
+   "time": "18:00:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-austin-texas-03-22-2027/event/3A00654F0BAB2CB9"
+  },
+  {
+   "artist": "The Interrupters",
+   "event": "The Interrupters",
+   "date": "2027-03-22",
+   "time": "19:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Rock",
+   "subgenre": "Punk",
+   "url": "https://www.axs.com/events/1617097/the-interrupters-tickets?skin=acllive&_gl=1*1x3kzqq*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0"
   }
  ]
 }
