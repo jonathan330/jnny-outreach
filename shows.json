@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-23 18:46 UTC",
+ "updated": "2026-12-24 18:24 UTC",
  "shows": [
-  {
-   "artist": "Gary Clark Jr.",
-   "event": "Gary Clark Jr. w/ Alan Haynes",
-   "date": "2026-12-23",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Rock",
-   "url": "https://www.ticketmaster.com/gary-clark-jr-w-alan-haynes-austin-texas-12-23-2026/event/3A00658FDB63C425"
-  },
   {
    "artist": "Toadies",
    "event": "Toadies - The Charmer Tour",
@@ -1310,6 +1300,26 @@
    "genre": "Rock",
    "subgenre": "Punk",
    "url": "https://www.axs.com/events/1617097/the-interrupters-tickets?skin=acllive&_gl=1*1x3kzqq*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0"
+  },
+  {
+   "artist": "Clutch",
+   "event": "CLUTCH: Give the People What They Want!",
+   "date": "2027-03-23",
+   "time": "17:00:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Metal",
+   "subgenre": "Heavy Metal",
+   "url": "https://www.ticketmaster.com/clutch-give-the-people-what-they-austin-texas-03-23-2027/event/3A00656396CF5148"
+  },
+  {
+   "artist": "Death Cab for Cutie",
+   "event": "Death Cab for Cutie w/ Swapmeet",
+   "date": "2027-03-23",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sC6"
   }
  ]
 }
