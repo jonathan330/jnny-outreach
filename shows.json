@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 18:24 UTC",
+ "updated": "2026-12-25 18:26 UTC",
  "shows": [
   {
    "artist": "Toadies",
@@ -1320,6 +1320,16 @@
    "genre": "Rock",
    "subgenre": "Alternative Rock",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sC6"
+  },
+  {
+   "artist": "Tori Kelly",
+   "event": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
+   "date": "2027-03-24",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.axs.com/events/1704193/tori-kelly-tickets?skin=acllive&_gl=1*f1yj5g*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3O"
   }
  ]
 }
