@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 18:26 UTC",
+ "updated": "2026-12-26 17:27 UTC",
  "shows": [
   {
    "artist": "Toadies",
@@ -1330,6 +1330,36 @@
    "genre": "Pop",
    "subgenre": "Pop",
    "url": "https://www.axs.com/events/1704193/tori-kelly-tickets?skin=acllive&_gl=1*f1yj5g*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3O"
+  },
+  {
+   "artist": "DJ Paul",
+   "event": "DJ Paul of Three 6 Mafia: Crunk Gods Tour w/ Montay",
+   "date": "2027-03-25",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Dance/Electronic",
+   "subgenre": "Club Dance",
+   "url": "https://www.ticketmaster.com/dj-paul-of-three-6-mafia-austin-texas-03-25-2027/event/3A0064D6E006194D"
+  },
+  {
+   "artist": "Gus Dapperton",
+   "event": "Gus Dapperton: 4 Dear Life Tour",
+   "date": "2027-03-25",
+   "time": "17:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Pop",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/gus-dapperton-4-dear-life-tour-austin-texas-03-25-2027/event/3A006555AB5AB3DE"
+  },
+  {
+   "artist": "The Psychedelic Furs",
+   "event": "Psychedelic Furs w/ Living Colour",
+   "date": "2027-03-25",
+   "time": "19:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvso0"
   }
  ]
 }
