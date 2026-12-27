@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-26 17:27 UTC",
+ "updated": "2026-12-27 17:51 UTC",
  "shows": [
-  {
-   "artist": "Toadies",
-   "event": "Toadies - The Charmer Tour",
-   "date": "2026-12-26",
-   "time": "20:00:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "Rock",
-   "subgenre": "Alternative Rock",
-   "url": "https://www.axs.com/events/1607328/toadies-tickets?skin=acllive&_gl=1*15sq0vw*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0NMLjE3OTc"
-  },
   {
    "artist": "Billy F Gibbons",
    "event": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
@@ -1360,6 +1350,66 @@
    "genre": "Rock",
    "subgenre": "Alternative Rock",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvso0"
+  },
+  {
+   "artist": "Bo Staloch",
+   "event": "Bo Staloch - The 'Too Big, Too Big' Tour",
+   "date": "2027-03-26",
+   "time": "18:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Folk",
+   "subgenre": "Folk",
+   "url": "https://www.ticketmaster.com/bo-staloch-the-too-big-too-austin-texas-03-26-2027/event/3A006530B545D8FA"
+  },
+  {
+   "artist": "Cursive",
+   "event": "Cursive",
+   "date": "2027-03-26",
+   "time": "20:00:00",
+   "venue": "The Mohawk-Austin",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_Zv"
+  },
+  {
+   "artist": "Dashboard Confessional",
+   "event": "Dashboard Confessional",
+   "date": "2027-03-26",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAk8o"
+  },
+  {
+   "artist": "Feid",
+   "event": "FEID - FERXXO - THE GREEN STAR Tour 2027",
+   "date": "2027-03-26",
+   "time": "20:00:00",
+   "venue": "Moody Center ATX",
+   "genre": "Latin",
+   "subgenre": "Latin",
+   "url": "https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-austin-texas-03-26-2027/event/3A006564EF1BCEC3"
+  },
+  {
+   "artist": "Julieta Venegas",
+   "event": "Julieta Venegas - Norteña Us Tour 2027",
+   "date": "2027-03-26",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "World",
+   "subgenre": "Latin",
+   "url": "https://www.axs.com/events/1647425/julieta-venegas-tickets?skin=acllive&_gl=1*1wqw494*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0N"
+  },
+  {
+   "artist": "Spencer Sutherland",
+   "event": "Spencer Sutherland: Lé Lovesick Tour",
+   "date": "2027-03-26",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/spencer-sutherland-le-lovesick-tour-austin-texas-03-26-2027/event/3A00658BEC8C161B"
   }
  ]
 }
