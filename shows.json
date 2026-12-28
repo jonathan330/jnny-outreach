@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-27 17:51 UTC",
+ "updated": "2026-12-28 22:04 UTC",
  "shows": [
-  {
-   "artist": "Billy F Gibbons",
-   "event": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
-   "date": "2026-12-27",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/the-jungle-show-w-gibbons-vaughan-austin-texas-12-27-2026/event/3A00654C1BEC89FF"
-  },
   {
    "artist": "Billy F Gibbons",
    "event": "The Jungle Show w/ Gibbons, Vaughan, Flanigin & Layton",
@@ -50,6 +40,16 @@
    "genre": "Rock",
    "subgenre": "Alternative Rock",
    "url": "https://www.ticketmaster.com/bob-schneider-w-nicky-diamonds-austin-texas-12-30-2026/event/3A006530D34A3780"
+  },
+  {
+   "artist": "Gorgon City",
+   "event": "Gorgon City (21+ Event)",
+   "date": "2026-12-31",
+   "time": "21:00:00",
+   "venue": "The Concourse Project",
+   "genre": "Dance/Electronic",
+   "subgenre": "Club Dance",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkp8A"
   },
   {
    "artist": "HeartByrne",
@@ -92,6 +92,16 @@
    "url": "https://www.ticketmaster.com/old-97s-w-buttercup-austin-texas-01-01-2027/event/3A006539E55D9916"
   },
   {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. w/ Support TBA",
+   "date": "2027-01-02",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-support-tba-austin-texas-01-02-2027/event/3A006596B01E5EA0"
+  },
+  {
    "artist": "Red NOT Chili Peppers",
    "event": "Red NOT Chili Peppers (RHCP Tribute) w/ Lips Speak Louder",
    "date": "2027-01-07",
@@ -130,6 +140,26 @@
    "genre": "Blues",
    "subgenre": "Blues",
    "url": "https://www.ticketmaster.com/jackie-vensons-5th-annual-january-residency-austin-texas-01-09-2027/event/3A006550D66D4A1A"
+  },
+  {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. (SOLO SET) w/ Monica Valli",
+   "date": "2027-01-10",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-solo-set-w-austin-texas-01-10-2027/event/3A006596B0215EA5"
+  },
+  {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. (BLUES DUO SET) w/ Soul Man Sam",
+   "date": "2027-01-13",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-blues-duo-set-austin-texas-01-13-2027/event/3A006596B0235EA7"
   },
   {
    "artist": "John Berry",
@@ -252,6 +282,16 @@
    "url": "https://www.ticketmaster.com/jackie-vensons-5th-annual-january-residency-austin-texas-01-23-2027/event/3A006550D6714A34"
   },
   {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. w/ Nico Little & the North Americans",
+   "date": "2027-01-27",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-nico-little-austin-texas-01-27-2027/event/3A006596B0245EAC"
+  },
+  {
    "artist": "MANIA: The ABBA Tribute",
    "event": "MANIA: The ABBA Tribute",
    "date": "2027-01-27",
@@ -370,6 +410,16 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe83d"
+  },
+  {
+   "artist": "Gary Clark Jr.",
+   "event": "Gary Clark Jr. w/ The Animeros",
+   "date": "2027-02-03",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Rock",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-the-animeros-austin-texas-02-03-2027/event/3A006596B0265EAF"
   },
   {
    "artist": "Andrea Bocelli",
@@ -1410,6 +1460,46 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/spencer-sutherland-le-lovesick-tour-austin-texas-03-26-2027/event/3A00658BEC8C161B"
+  },
+  {
+   "artist": "Alexisonfire",
+   "event": "ALEXISONFIRE & POISON THE WELL",
+   "date": "2027-03-27",
+   "time": "18:00:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/alexisonfire-poison-the-well-austin-texas-03-27-2027/event/3A00655BE95D25EE"
+  },
+  {
+   "artist": "Durand Jones & The Indications",
+   "event": "Durand Jones & The Indications - Cruisin' To The Park 2027 Tour",
+   "date": "2027-03-27",
+   "time": "20:00:00",
+   "venue": "Austin City Limits Live at The Moody Theater",
+   "genre": "R&B",
+   "subgenre": "Soul",
+   "url": "https://www.axs.com/events/1663526/durand-jones-the-indications-tickets?skin=acllive&_gl=1*16ucw10*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I"
+  },
+  {
+   "artist": "Noah Rinker",
+   "event": "Noah Rinker",
+   "date": "2027-03-27",
+   "time": "18:00:00",
+   "venue": "Scoot Inn",
+   "genre": "Folk",
+   "subgenre": "Folk",
+   "url": "https://www.ticketmaster.com/noah-rinker-austin-texas-03-27-2027/event/3A006566AC42A1F6"
+  },
+  {
+   "artist": "The Plot In You",
+   "event": "The Plot In You",
+   "date": "2027-03-27",
+   "time": "19:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "Rock",
+   "subgenre": "Alternative Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Muo"
   }
  ]
 }
