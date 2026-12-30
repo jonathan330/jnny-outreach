@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-29 19:41 UTC",
+ "updated": "2026-12-30 23:38 UTC",
  "shows": [
-  {
-   "artist": "Benny Turner Album Release & Freddie King Celebration",
-   "event": "Benny Turner Album Release & Freddie King Celebration",
-   "date": "2026-12-29",
-   "time": "19:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Blues",
-   "subgenre": "Blues",
-   "url": "https://www.ticketmaster.com/benny-turner-album-release-freddie-king-austin-texas-12-29-2026/event/3A00655540470F53"
-  },
-  {
-   "artist": "The Temptations",
-   "event": "Temptations",
-   "date": "2026-12-29",
-   "time": "19:30:00",
-   "venue": "Austin City Limits Live at The Moody Theater",
-   "genre": "R&B",
-   "subgenre": "R&B",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZy4e"
-  },
   {
    "artist": "Bob Schneider",
    "event": "Bob Schneider w/ Nicky Diamonds",
@@ -202,6 +182,16 @@
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa0v"
   },
   {
+   "artist": "Soul Man Sam",
+   "event": "Blue Monday w/ Soul Man Sam & Lindsay Beaver ",
+   "date": "2027-01-18",
+   "time": "19:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-01-18-2027/event/3A00659CA60F3DB2"
+  },
+  {
    "artist": "Jake Andrews w/ Paul Val & More Special Guests",
    "event": "Jake Andrews w/ Paul Val & More Special Guests",
    "date": "2027-01-19",
@@ -270,6 +260,16 @@
    "genre": "Blues",
    "subgenre": "Blues",
    "url": "https://www.ticketmaster.com/jackie-vensons-5th-annual-january-residency-austin-texas-01-23-2027/event/3A006550D6714A34"
+  },
+  {
+   "artist": "Soul Man Sam",
+   "event": "Blue Monday w/ Soul Man Sam & Brad Stivers",
+   "date": "2027-01-25",
+   "time": "19:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-01-25-2027/event/3A00659CA6113DB6"
   },
   {
    "artist": "Gary Clark Jr.",
@@ -390,6 +390,16 @@
    "genre": "Pop",
    "subgenre": "Pop",
    "url": "https://www.axs.com/events/1580750/stella-lefty-tickets?skin=acllive"
+  },
+  {
+   "artist": "Soul Man Sam",
+   "event": "Blue Monday w/ Soul Man Sam & Brad Stivers",
+   "date": "2027-02-01",
+   "time": "19:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-02-01-2027/event/3A00659CA6133DC6"
   },
   {
    "artist": "Daughtry",
@@ -530,6 +540,16 @@
    "genre": "Other",
    "subgenre": "Undefined",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7F4A"
+  },
+  {
+   "artist": "Soul Man Sam",
+   "event": "Blue Monday w/ Soul Man Sam & Lindsay Beaver ",
+   "date": "2027-02-08",
+   "time": "19:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Blues",
+   "subgenre": "Blues",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-02-08-2027/event/3A00659CA6153DD0"
   },
   {
    "artist": "Texas Headhunters feat. Ian Moore, Jesse Dayton & Johnny Moeller",
@@ -1500,6 +1520,16 @@
    "genre": "Hip-Hop/Rap",
    "subgenre": "Urban",
    "url": "https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-austin-texas-03-28-2027/event/3A00656393604BC0"
+  },
+  {
+   "artist": "The Starting Line",
+   "event": "The Starting Line",
+   "date": "2027-03-29",
+   "time": "18:00:00",
+   "venue": "Stubb's Waller Creek Amphitheater",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/the-starting-line-austin-texas-03-29-2027/event/3A00657803C9A4AF"
   }
  ]
 }
