@@ -1,16 +1,6 @@
 {
- "updated": "2027-01-01 19:32 UTC",
+ "updated": "2027-01-02 17:57 UTC",
  "shows": [
-  {
-   "artist": "Old 97's",
-   "event": "Old 97's w/ Buttercup",
-   "date": "2027-01-01",
-   "time": "20:00:00",
-   "venue": "Antone's Nightclub",
-   "genre": "Rock",
-   "subgenre": "Pop",
-   "url": "https://www.ticketmaster.com/old-97s-w-buttercup-austin-texas-01-01-2027/event/3A006539E55D9916"
-  },
   {
    "artist": "Gary Clark Jr.",
    "event": "Gary Clark Jr. w/ Sana Sana Música",
@@ -1500,6 +1490,46 @@
    "genre": "Rock",
    "subgenre": "Pop",
    "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UjU"
+  },
+  {
+   "artist": "Fonseca",
+   "event": "Antes Que El Tiempo Se Vaya Tour",
+   "date": "2027-04-01",
+   "time": "20:00:00",
+   "venue": "United Heritage Hall",
+   "genre": "World",
+   "subgenre": "Latin",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAka38"
+  },
+  {
+   "artist": "Marc Broussard",
+   "event": "Marc Broussard",
+   "date": "2027-04-01",
+   "time": "20:00:00",
+   "venue": "Antone's Nightclub",
+   "genre": "Rock",
+   "subgenre": "Pop",
+   "url": "https://www.ticketmaster.com/marc-broussard-austin-texas-04-01-2027/event/3A00653D0F47DB95"
+  },
+  {
+   "artist": "The Band Feel",
+   "event": "The Band Feel",
+   "date": "2027-04-01",
+   "time": "20:00:00",
+   "venue": "3TEN ACL Live",
+   "genre": "Rock",
+   "subgenre": "Blues-Rock",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAfZe"
+  },
+  {
+   "artist": "Twilight In Concert",
+   "event": "Twilight in Concert",
+   "date": "2027-04-01",
+   "time": "19:30:00",
+   "venue": "Bass Concert Hall",
+   "genre": "Other",
+   "subgenre": "Other",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvx4O"
   }
  ]
 }
